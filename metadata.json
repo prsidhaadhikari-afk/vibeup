@@ -1,0 +1,6 @@
+{
+  "name": "VibeUp",
+  "description": "Share Your Vibe. Find Your People. A vibrant social networking app with feed, Vibe Polls, Daily Challenges, Explore, Messaging, and Dark Mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
